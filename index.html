@@ -1,11 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regalinchi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Primer div (visible inicialmente) -->
+    <div id="Primero" class="visible">
+        <label>Cupón sorpresa para dos</label><br>
+        <div class="emoji-container">
+            <img src="Monkey.png" alt="🐵" class="emoji-grande">
+        </div>
+        <button id="abrirBtn">Abrir</button>
+    </div>
     
+    <!-- Segundo div (oculto inicialmente) -->
+    <div id="Segundo" class="oculto">
+        <!-- Aquí irá la imagen -->
+        <img class="imagen-cupon" src="Sushi.jpg" alt="Cupón de sushi">
+        <div class="emoji-container">
+            <img src="Lengua.png" alt="😛" class="emoji-grande">
+        </div>
+        <label>Ticket regalo para una comida en el japo</label>
+    </div>
+    
+    <script src="script.js"></script>
 </body>
 </html>
